@@ -31,7 +31,7 @@ I am a Junior Fullstack Developer with a strong foundation in Fine Arts, which g
 
 ### 📂 Featured Project
 
-#### [E-Commerce Platform](https://github.com/sargis-builds/CV) *(Եթե CV-ի հղումն ուզում ես, սա թող, բայց ավելի լավ է գրես `e-commerce-shop`-ի հղումը)*
+#### [E-Commerce Platform](https://github.com/sargis-builds/CV) 
 A fully functional e-commerce web application built from scratch using PHP and MySQL. 
 - **Architecture:** Object-Oriented (OOP)
 - **Features:** Secure User Authentication, AJAX Shopping Cart, Admin CRUD, Stock Management, Order History.
